@@ -1,0 +1,61 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #fafafa;
+  color: #531f7e;
+}
+
+h1 {
+  text-align: center;
+}
+
+#search {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+#search:focus {
+  outline: 2px solid #5e1076;
+  border-color: transparent;
+}
+
+#status {
+  margin: 12px 0;
+  color: #666;
+}
+
+#menu-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.menu-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.menu-item h3 {
+  margin: 0 0 4px;
+}
+
+.menu-item p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.category {
+  font-size: 0.8rem;
+  background: #eee;
+  padding: 2px 8px;
+  border-radius: 12px;
+}

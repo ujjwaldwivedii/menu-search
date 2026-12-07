@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Margherita Pizza", "category": "Pizza", "price": 299, "description": "Classic tomato and mozzarella" },
+  { "id": 2, "name": "Pepperoni Pizza", "category": "Pizza", "price": 399, "description": "Spicy pepperoni with cheese" },
+  { "id": 3, "name": "Paneer Tikka Pizza", "category": "Pizza", "price": 349, "description": "Smoky paneer with onions" },
+  { "id": 4, "name": "Veg Burger", "category": "Burgers", "price": 149, "description": "Crispy patty with fresh veggies" },
+  { "id": 5, "name": "Chicken Burger", "category": "Burgers", "price": 199, "description": "Grilled chicken with mayo" },
+  { "id": 6, "name": "Cold Coffee", "category": "Drinks", "price": 120, "description": "Iced coffee with cream" },
+  { "id": 7, "name": "Mango Lassi", "category": "Drinks", "price": 90, "description": "Sweet chilled yogurt drink" },
+  { "id": 8, "name": "Fresh Lime Soda", "category": "Drinks", "price": 70, "description": "Sweet or salted" },
+  { "id": 9, "name": "Gulab Jamun", "category": "Desserts", "price": 80, "description": "Warm milk dumplings in syrup" },
+  { "id": 10, "name": "Chocolate Brownie", "category": "Desserts", "price": 130, "description": "Fudgy brownie with ice cream" },
+  { "id": 11, "name": "French Fries", "category": "Sides", "price": 99, "description": "Crispy salted fries" },
+  { "id": 12, "name": "Garlic Bread", "category": "Sides", "price": 110, "description": "Toasted with garlic butter" }
+]
